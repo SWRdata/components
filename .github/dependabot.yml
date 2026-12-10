@@ -24,3 +24,8 @@ updates:
         patterns:
           - 'vitest'
           - '@vitest*'
+    ignore:
+      # enhanced-img 1.x breaks components with <style lang="scss">.
+      # Remove once https://github.com/sveltejs/kit/issues/17545 is fixed.
+      - dependency-name: '@sveltejs/enhanced-img'
+        versions: ['1.x']
