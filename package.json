@@ -30,5 +30,8 @@
 		"sharp": true,
 		"svelte-preprocess": true,
 		"@parcel/watcher": true
+	},
+	"devDependencies": {
+		"vitest": "^5.1.2"
 	}
 }
