@@ -11,18 +11,6 @@ export default defineConfig(({ mode }) => {
 		base: env.ASSETS_PATH || '/',
 		plugins: [
 			{
-				name: 'resolve-custom-imports',
-				enforce: 'pre',
-				resolveId(id) {
-					if (id === '$app/environment') {
-						return resolve(__dirname, 'src/lib/shims/app-environment.ts');
-					}
-					if (id.startsWith('@swr-data-lab/components/dist/')) {
-						return resolve(__dirname, 'node_modules', id);
-					}
-				}
-			},
-			{
 				name: 'inject-to-body',
 				enforce: 'post',
 				transformIndexHtml: {
